@@ -16,7 +16,7 @@ Our code reproduction failed to reach the performance indicated by the paper, as
 There are many reasons why attempting to reproduce the results of others is valuable: if you succeed, it gives strong credibility to the paper's methods, more than only peer reviews can provide. If instead you fail, this can still say valuable things about the paper under study, without discrediting its findings: perhaps the method that is being proposed is viable and reproducable, but the communication by the authors was lacking. We believe this paper to be such a case.
 In the process of reproducing this paper without using the code, we found that the network used by the authors contains numerous components that are poorly documented, or not documented at all:
 
-- Apart one component, the paper never specifies kernel sizes, padding, stride or other settings of the (de)convolutions
+- Apart from one component, the paper never specifies kernel sizes, padding, stride or other settings of the (de)convolutions
 - The paper contains an error, saying there are "6 convolutions [and] 5 deconvolutions" when in fact our TA had to confirm for us that there are 6 of both
 - The paper does not contain any variation of the phrase "regularisation" once, it was up to us to determine when and how regularisation should be applied.
 - In a similar vein, the paper never specifies the activation function for any of the components
