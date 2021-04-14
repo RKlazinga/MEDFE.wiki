@@ -1,1 +1,0 @@
-The blog post describing our implementation can be found [here](https://github.com/RKlazinga/DL66/wiki/Reproduction-Blog:-Rethinking-Image-Inpainting-via-a-Mutual-Encoder-Decoder-with-Feature-Equalizations).
