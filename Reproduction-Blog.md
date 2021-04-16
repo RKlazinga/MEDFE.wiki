@@ -1,5 +1,4 @@
-_By Luc Everse (4470397) and Rembrandt Klazinga (4674642)_
-_luc@wukl.net, rembrandt.klazinga@hotmail.com_
+_By Luc Everse (4470397, luc@wukl.net) and Rembrandt Klazinga (4674642, rembrandt.klazinga@hotmail.com)_
 
 # Paper Introduction
 This blog covers our progress and conclusions in attempting to reproduce [**Rethinking Image Inpainting via a Mutual Encoder Decoder with Feature Equalizations** (Liu et al., 2020)](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470715.pdf).
