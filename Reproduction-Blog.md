@@ -2,14 +2,23 @@
 This blog covers our progress and conclusions in attempting to reproduce [**Rethinking Image Inpainting via a Mutual Encoder Decoder with Feature Equalizations** (Liu et al., 2020)](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470715.pdf).
 The paper shows state-of-the-art performance in image inpainting tasks on multiple datasets.
 It achieves this by combining multiple methods that have individually reached state-of-the-art performance, and by introducing a new technique for range and spatial equalisation.
+The network uses an encoder-decoder architecture with multiple added components, and is shown below.
 
-# Plan
+![Topology](https://i.imgur.com/oDUBk2i.png)
+
+# Project Plan
 At the start of the project, we decided that we wanted to perform a full reimplementation, without using existing code.
 Specifically, our goal was to reproduce the results shown in figure 5 of the paper:
-![Figure 5](https://i.imgur.com/myYNyMF.png)
+
+![Figure 5](https://i.imgur.com/CLVpMoP.png)
 
 # Results
 Our code reproduction failed to reach the performance indicated by the paper, as can be observed in the images below.
+
+![Reconstruction Only](https://i.imgur.com/H2AlvWz.png)
+
+With Adversarial 
+![Adversarial](https://i.imgur.com/Q1zRecZ.png)
 [insert the best images we have here]
 
 # Discussion
