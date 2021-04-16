@@ -46,7 +46,7 @@ We identify two categories of problems with the paper: a lack of information abo
 
 Firstly, the authors' methods are unclear in the following ways:
 - Training
-   - The paper does not specify any hyperparameters related to training, such as the learning rate, momentum, or others. We used a learning rate of 2 * 10^-4 based on other papers.
+   - The paper does not specify any hyperparameters related to training, except for the learning rate. We left the other hyperparameters at their default values.
    - The paper does not describe the training process in detail. It is only mentioned that the CelebA dataset took 6 epochs to train, and that data amplification was performed "such as flipping". The size of the dataset after this unspecified amplification is not given. We do not amplify the dataset.
 - Convolutions
    - Apart from one component, the paper never specifies kernel sizes, padding, stride or other settings of the (de)convolutions. We estimated these values using papers the authors referenced.
