@@ -50,7 +50,7 @@ Firstly, the authors' methods are unclear in the following ways:
    - The paper does not describe the training process in detail. It is only mentioned that the CelebA dataset took 6 epochs to train, and that data augmentation was performed "such as flipping". The size of the dataset after this unspecified augmentation is not given. We do not augment the dataset.
 - Convolutions
    - Apart from one component, the paper never specifies kernel sizes, padding, stride or other settings of the (de)convolutions. We estimated these values using papers the authors referenced.
-   - Critically, the paper never states the number of input of output features of any of the convolutions: we were forced to make an educated guess based on the shape of blocks in figure 3.
+   - Critically, the paper never states the number of input or output features of any of the convolutions: we were forced to make an educated guess based on the shape of blocks in figure 3.
    - The paper contains an explicit error, saying there are "6 convolutions [and] 5 deconvolutions" when in fact our TA had to confirm for us that there are 6 of both.
 - Network
    - The paper does not contain any variation of the phrase "regularisation" once. We chose to use batch normalisation where we deemed it appropriate. 
