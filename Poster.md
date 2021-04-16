@@ -1,1 +1,1 @@
-[WIP]
+![Poster](https://i.imgur.com/DlNIcz5.jpg)
