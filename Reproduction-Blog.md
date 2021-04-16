@@ -36,7 +36,7 @@ The loss component that would be most likely to fix this problem and add details
 However, in our implementation the use of adversarial loss only introduces a form of structured noise, as can be seen below.
 ![Adversarial](https://i.imgur.com/Q1zRecZ.png)
 
-There are some components that are still disabled in these cases, namely the BPA function and style loss. The former simply adds noise to the network output without contributing to the quality. The latter causes issues with convergence entirely: even with a lowered weight, it seems to dominate the gradient descent, and prevent other, more reasonable losses from taking effect.
+There are some components that are still disabled in these cases, namely the BPA function and style and perceptual losses. The former simply adds noise to the network output without contributing to the quality. The latter cause issues with convergence entirely: even with a lowered weight, they seem to dominate the gradient descent, and prevent other, more reasonable losses from taking effect.
 
 # Discussion
 There are many reasons why attempting to reproduce the results of others is valuable: if you succeed, it gives strong credibility to the paper's methods, more than only peer reviews can provide. If instead you fail, this can still say valuable things about the paper under study, without discrediting its findings: perhaps the method that is being proposed is viable and reproducable, but the communication by the authors was lacking. We believe this paper to be such a case.
